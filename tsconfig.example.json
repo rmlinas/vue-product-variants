@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "jsx": "preserve"
+  },
+  "include": [
+    "examples/**/*.ts",
+    "examples/**/*.vue",
+    "examples/**/*.d.ts",
+    "src/**/*.ts",
+    "test/fixtures.ts"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "vue-product-variants",
+  "version": "0.1.0",
+  "description": "Vue 3 helpers for selecting product option combinations and matching variants.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./core": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.2",
+    "typescript": "5.7.2",
+    "vite": "6.4.6",
+    "vitest": "5.1.2",
+    "vue": "3.5.48",
+    "vue-tsc": "3.4.5"
+  },
+  "scripts": {
+    "dev": "vite --mode example",
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json && vue-tsc --noEmit -p tsconfig.example.json",
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "build:example": "vite build --mode example",
+    "check:archive": "node scripts/check-installed-archive.mjs"
+  }
+}
